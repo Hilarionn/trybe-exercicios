@@ -51,3 +51,76 @@ if (soma === 180){
 }
 
 // ==================================================================================================================================
+
+const peca = 'Rainha'
+switch (peca) {
+    case "Torre":
+        console.log('A torre só pode se movimentar horizontalmente ou verticalmente, sem limite de casas, até a próxima peça');
+        
+        break;
+    case "Peão":
+        console.log('O peão só pode se movimentar uma casa pra frente, exceto na primeira jogada, que pode andar duas, e para comer, apenas uma na diagonal.');
+
+    case "Cavalo":
+        console.log('O cavalo se movimenta em L');
+        
+        break;
+    
+    case "Rainha":
+        console.log('A Rainha se movimenta livremente.');
+        
+        break;
+
+    case "Rei":
+        console.log('O Rei se movimenta livremente mas apenas uma casa ao seu redor.');
+
+
+    break;
+    case "Bispo":
+        console.log('O Bispo se movimenta apenas na diagonal.');
+        
+        break;
+        
+        
+    default:
+        console.log('Peça inválida.');
+        break;
+};
+
+// ==================================================================================================================================
+
+
+console.log('Imprimindo TRUE se ao menos uma das três variáveis for de valor PAR');
+
+let valida = true;
+if((numero1 % 2 == 0) || (numero2 % 2 == 0) || (numero3 % 2 == 0)){
+
+    
+} else {
+    valida = false;
+}
+ console.log(valida);
+
+
+ // ==================================================================================================================================
+
+
+ console.log('Cálculo de salário líquido a ser recebido');
+ 
+ const salarioBruto = 6000;
+ let percentualInss;
+ const aliquotaMaxima = 570.88;
+
+if(salarioBruto <= 1556.94) {
+    percentualInss = 8;
+} else if(salarioBruto >= 1556.95 && salarioBruto <= 2594.92){
+    percentualInss = 9;
+} else if( salarioBruto >= 2594.93 && salarioBruto <= 5189.82){
+    percentualInss = 11;
+} else {
+    percentualInss = null;
+}
+
+ const aliquotaINSS = percentualInss === null ? aliquotaMaxima : salarioBruto / 100 * percentualInss;
+
+ console.log(aliquotaINSS.toFixed(2));
