@@ -124,3 +124,32 @@ if(salarioBruto <= 1556.94) {
  const aliquotaINSS = percentualInss === null ? aliquotaMaxima : salarioBruto / 100 * percentualInss;
 
  console.log(aliquotaINSS.toFixed(2));
+
+ // imposto de renda
+
+ let parcelaFixa;
+ let aliquotaIr;
+
+
+ if (salarioBruto <= 1903.98){
+    aliquotaIr = 0;
+    parcelaFixa = 0;
+ }else if (salarioBruto > 1903.89 && salarioBruto <= 2826.65){
+    aliquotaIr = 7.5;
+    parcelaFixa = 142.80;
+ } else if (salarioBruto >= 2826.66 && salarioBruto <= 3751.05){
+    aliquotaIr = 15;
+    parcelaFixa = 354.80
+ } else if(salarioBruto >= 3751.06 && salarioBruto <= 4664.68){
+    aliquotaIr = 22.5;
+    parcelaFixa = 636.13;
+ } else if (salarioBruto > 4664.68){
+    aliquotaIr  = 27.5;
+    parcelaFixa = 869.36;
+ };
+
+ const resultado = ((salarioBruto / 100 * aliquotaIr) - parcelaFixa);
+
+ console.log(salarioBruto - resultado);
+ 
+ 
